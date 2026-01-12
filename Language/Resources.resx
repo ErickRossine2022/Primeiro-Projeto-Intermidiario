@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<!--Tradução de Cada Status que o Pedido Vai Está-->
+	<data name="OrderStatus_Canceled" xml:space="preserve">
+    <value>Pedido Cancelado</value>
+    <comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderStatus_Delivered" xml:space="preserve">
+    <value>Entregue</value>
+    <comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderStatus_Pending" xml:space="preserve">
+    <value>Pendente</value>
+    <comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderStatus_Preparing" xml:space="preserve">
+    <value>Preparando</value>
+    <comment>Tradução Português</comment>
+  </data>
+	<data name="OrderStatus_Ready" xml:space="preserve">
+    <value>Pronto</value>
+    <comment>Tradução Portugûes</comment>
+  </data>
+	<!--Nome Que Irá Exbir no ToString da Classe Order.cs-->
+	<data name="OrderName" xml:space="preserve">
+    <value>Pedido</value>	
+	<comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderCode" xml:space="preserve">
+    <value>Codigo</value>	
+	<comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderPrice" xml:space="preserve">
+    <value>Preço</value>	
+	<comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderQuantity" xml:space="preserve">
+    <value>Quantidade</value>	
+	<comment>Tradução Portugûes</comment>
+  </data>
+	<data name="OrderDateTime" xml:space="preserve">
+    <value>Data/Hora</value>	
+	<comment>Tradução Portugûes</comment>
+  </data>
+	<data name="NameOrderStatus" xml:space="preserve">
+    <value>Status</value>	
+	<comment>Tradução Portugûes</comment>
+  </data>
+	<!-- Mensagem exibida ao iniciar o programa -->
+	<data name="Menu_Title" xml:space="preserve">
+	  <value>Cardapio da nossa Lanchonete</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Menu_BuyQuestion" xml:space="preserve">
+	  <value>Deseja Comprar Algo?</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Prompt_ProductName" xml:space="preserve">
+	  <value>Digite o Nome Do Cardapio</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<!-- Informações -->
+	<data name="Info_EmptyName" xml:space="preserve">
+	  <value>Você deixou o Campo Nome Vazio ou Com Espaços</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Action_TryAgain" xml:space="preserve">
+	  <value>Tente Novamente!</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Action_InvalidOption" xml:space="preserve">
+	  <value>Opção inválida, tente novamente</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="App_PressEnterToContinue" xml:space="preserve">
+	  <value>Aperte 'Enter' Para Continuar</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<!-- Quantidade -->
+	<data name="Prompt_Quantity" xml:space="preserve">
+	  <value>Quantidade</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Error_InvalidQuantity" xml:space="preserve">
+	  <value>Você Digitou um Nome Ao Inves de Quantidade</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Error_ProductNotFound" xml:space="preserve">
+	  <value>Produto não encontrado</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<!-- Pagamento -->
+	<data name="Payment_MenuTitle" xml:space="preserve">
+	  <value>Qual Tipo de Pagamento Você quer?</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Prompt_SelectOption" xml:space="preserve">
+	  <value>Digite Opção (1 a 5)</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="App_FinishProgram" xml:space="preserve">
+	  <value>Programa Finalizado</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Error_InvalidNumber" xml:space="preserve">
+	  <value>Não foi possivel Converter Sua Opção para um Numero Valido</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<!-- Tipos de pagamento -->
+	<data name="Payment_Money" xml:space="preserve">
+	  <value>Dinheiro</value>
+       <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Payment_CreditCard" xml:space="preserve">
+	  <value>Cartão de Credito</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Payment_DebitCard" xml:space="preserve">
+	  <value>Cartão de Debito</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Payment_Pix" xml:space="preserve">
+	  <value>Pix</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+	<data name="Action_Cancel" xml:space="preserve">
+	  <value>Cancelar</value>
+	  <comment>Tradução Portugûes</comment>
+	</data>
+
+</root>

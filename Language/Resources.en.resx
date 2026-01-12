@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<!--Translation of Each Status the Order Will Have-->
+	<data name="OrderStatus_Canceled" xml:space="preserve">
+    <value>Canceled</value>
+    <comment>English translation</comment>
+  </data>
+	<data name="OrderStatus_Delivered" xml:space="preserve">
+    <value>Delivered</value>
+    <comment>English translation</comment>
+  </data>
+	<data name="OrderStatus_Pending" xml:space="preserve">
+    <value>Pending</value>
+    <comment>English translation</comment>
+  </data>
+	<data name="OrderStatus_Preparing" xml:space="preserve">
+    <value>Preparing</value>
+    <comment>English translation</comment>
+  </data>
+	<data name="OrderStatus_Ready" xml:space="preserve">
+    <value>Ready</value>
+    <comment>English translation</comment>
+  </data>
+	<!--Name That Will Be Displayed in the ToString of the Order.cs Class-->
+	<data name="OrderName" xml:space="preserve">
+    <value>Order</value>	
+	<comment>English translation</comment>
+  </data>
+	<data name="OrderCode" xml:space="preserve">
+    <value>Code</value>	
+	<comment>English translation</comment>
+  </data>
+	<data name="OrderPrice" xml:space="preserve">
+    <value>Price</value>	
+	<comment>English translation</comment>
+  </data>
+	<data name="OrderQuantity" xml:space="preserve">
+    <value>Quantity</value>	
+	<comment>English translation</comment>
+  </data>
+	<data name="OrderDateTime" xml:space="preserve">
+    <value>Date/Time</value>	
+	<comment>English translation</comment>
+  </data>
+	<data name="NameOrderStatus" xml:space="preserve">
+    <value>Status</value>	
+	<comment>English translation</comment>
+  </data>
+	<!-- Message displayed when the program starts -->
+	<data name="Menu_Title" xml:space="preserve">
+	  <value>Our Snack Bar Menu</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Menu_BuyQuestion" xml:space="preserve">
+	  <value>Would you like to buy something?</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Prompt_ProductName" xml:space="preserve">
+	  <value>Enter the menu item name</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<!-- Information -->
+	<data name="Info_EmptyName" xml:space="preserve">
+	  <value>You left the name field empty or filled with spaces</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Action_TryAgain" xml:space="preserve">
+	  <value>Try again!</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Action_InvalidOption" xml:space="preserve">
+	  <value>Invalid option, please try again</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="App_PressEnterToContinue" xml:space="preserve">
+	  <value>Press 'Enter' to continue</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<!-- Quantity -->
+	<data name="Prompt_Quantity" xml:space="preserve">
+	  <value>Quantity</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Error_InvalidQuantity" xml:space="preserve">
+	  <value>You entered text instead of a quantity</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Error_ProductNotFound" xml:space="preserve">
+	  <value>Product not found</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<!-- Payment -->
+	<data name="Payment_MenuTitle" xml:space="preserve">
+	  <value>Which payment method do you want?</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Prompt_SelectOption" xml:space="preserve">
+	  <value>Enter option (1 to 5)</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="App_FinishProgram" xml:space="preserve">
+	  <value>Program finished</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Error_InvalidNumber" xml:space="preserve">
+	  <value>Could not convert your option to a valid number</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<!-- Payment types -->
+	<data name="Payment_Money" xml:space="preserve">
+	  <value>Cash</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Payment_CreditCard" xml:space="preserve">
+	  <value>Credit Card</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Payment_DebitCard" xml:space="preserve">
+	  <value>Debit Card</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Payment_Pix" xml:space="preserve">
+	  <value>Pix</value>
+	  <comment>English Translation</comment>
+	</data>
+
+	<data name="Action_Cancel" xml:space="preserve">
+	  <value>Cancel</value>
+	  <comment>English Translation</comment>
+	</data>
+</root>
